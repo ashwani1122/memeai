@@ -74,8 +74,9 @@ def get_user_api_key(user: User, db: Session) -> Optional[str]:
         UserApiKey.user_id == user.id,
         UserApiKey.is_valid == True
     ).first()
-    print("this is the user api key")
-    print(get_user_api_key(user, db))
+    # print(get_user_api_key(user, db))
+    print("after pringt this is the user api key")
+
     if not api_key_record:
         return None
 

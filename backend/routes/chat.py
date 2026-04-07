@@ -25,9 +25,9 @@ from services.openrouter_client import create_openrouter_client
 
 
 router = APIRouter(prefix="/api", tags=["chat"])
+print("controle reach here /chat ")
 
-
-@router.post("/chat", response_model=ChatResponse)
+@router.post("/chat", response_model=ChatResponse)  
 async def chat(
     request: ChatRequest,
     db: Session = Depends(get_db),
@@ -43,7 +43,7 @@ async def chat(
     """
     try:
         api_key, user = auth_result
-
+        
         # Use user.id as the conversation_id for memory isolation
         conversation_id = user.id
         ensure_conversation_exists(db, conversation_id)

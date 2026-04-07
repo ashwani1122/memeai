@@ -122,6 +122,7 @@ def build_user_info(user: User, db: Session) -> dict:
 def signup(request: SignUpRequest, db: Session = Depends(get_db)):
     """Create a new user account and return tokens."""
     # Check if email already exists
+    print("controle reached to signup endpointx")
     existing_user = db.query(User).filter(User.email == request.email).first()
     if existing_user:
         raise HTTPException(
@@ -131,6 +132,8 @@ def signup(request: SignUpRequest, db: Session = Depends(get_db)):
 
     # Validate password
     if len(request.password) < 8:
+        print("controle reached to signup endpoint and password is less than 8")
+
         raise HTTPException(
             status_code=status.HTTP_400_BAD_REQUEST,
             detail="Password must be at least 8 characters",
@@ -142,7 +145,11 @@ def signup(request: SignUpRequest, db: Session = Depends(get_db)):
         email=request.email,
         hashed_password=hash_password(request.password),
     )
+    print("controle reached to signup endpoint and user created")
+
     db.add(user)
+    print("controle reached to signup endpoint and user created 100%")
+
     db.commit()
     db.refresh(user)
 
