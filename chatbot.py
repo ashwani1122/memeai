@@ -26,10 +26,10 @@ from contextmemory.db.models.memory import Memory as MemoryModel
 # ═══════════════════════════════════════════════════════
 
 # OpenRouter API Key
-OPENROUTER_API_KEY = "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"
+OPENROUTER_API_KEY = "sk-................"
 
 # Neon PostgreSQL Database URL
-DATABASE_URL = "postgresql://neondb_owner:npg_HXf1hbaKRBT2@ep-odd-shape-a1aiejrv-pooler.ap-southeast-1.aws.neon.tech/neondb?sslmode=require"
+DATABASE_URL = "............."
 
 # LLM Configuration
 LLM_MODEL = "openai/gpt-4o-mini"  # Model for chat responses
