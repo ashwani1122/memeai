@@ -32,9 +32,9 @@ OPENROUTER_API_KEY = "sk-or-v1-d337aff226705829e418c35ec39e357ed7f7d39ce68ec87d3
 DATABASE_URL = "postgresql://neondb_owner:npg_HXf1hbaKRBT2@ep-odd-shape-a1aiejrv-pooler.ap-southeast-1.aws.neon.tech/neondb?sslmode=require"
 
 # LLM Configuration
-LLM_MODEL = "qwen/qwen3.6-plus:free"  # Model for chat responses
-EXTRACTION_MODEL = "qwen/qwen3.6-plus:free"  # Model for memory extraction
-EMBEDDING_MODEL = "qwen/qwen3.6-plus:free"
+LLM_MODEL = "openai/gpt-4o-mini"  # Model for chat responses
+EXTRACTION_MODEL = "openai/gpt-4o-mini"  # Model for memory extraction
+EMBEDDING_MODEL = "openai/gpt-4o-mini"
 
 # ═══════════════════════════════════════════════════════
 # TERMINAL COLORS

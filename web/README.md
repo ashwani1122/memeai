@@ -285,7 +285,7 @@ MIT License - See root LICENSE file
 
 ## 📞 Support
 
-- GitHub Issues: [Create an issue](https://github.com/samiksha0shukla/context-memory/issues)
+- GitHub Issues: [Create an issue](https://github.com/ashwani0shukla/context-memory/issues)
 - Documentation: [README.md](../README.md)
 - Architecture: [ARCHITECTURE_FLOW_DIAGRAM_FINAL.md](../ARCHITECTURE_FLOW_DIAGRAM_FINAL.md)
 

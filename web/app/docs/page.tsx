@@ -660,12 +660,12 @@ export DATABASE_URL="postgresql://..."`}
                     filename="add_memories.py"
                     code={`# Add memories from a conversation
 messages = [
-    {"role": "user", "content": "Hi, I'm Samiksha and I love Python programming"},
+    {"role": "user", "content": "Hi, I'm ashwani and I love Python programming"},
     {"role": "assistant", "content": "Nice to meet you! Python is great."},
 ]
 
 result = memory.add(messages=messages, conversation_id=1)
-# Returns: {'semantic': ['User is named Samiksha', 'User loves Python'], 'bubbles': []}`}
+# Returns: {'semantic': ['User is named ashwani', 'User loves Python'], 'bubbles': []}`}
                   />
                 </div>
 

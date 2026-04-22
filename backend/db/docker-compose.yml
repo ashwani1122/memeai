@@ -9,7 +9,7 @@ services:
     environment:
       POSTGRES_DB: contextmemorydb
       POSTGRES_USER: contextmemory
-      POSTGRES_PASSWORD: your_password_here
+      POSTGRES_PASSWORD: npg_yWIcGkud5F1f
     volumes:
       - postgres_data:/var/lib/postgresql/data
 
